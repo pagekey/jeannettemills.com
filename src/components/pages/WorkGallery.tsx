@@ -18,18 +18,20 @@ const galleryItems: GalleryItem[] = [
     kind: "photo",
     src: candidPhoto,
     description: "Jeannette smiling at someone in a school hallway",
+    caption: "Jeannette Mills, leadership speaker and trainer",
   },
   {
     kind: "photo",
     src: meetingRoomPhoto,
     description: "Jeannette standing beside a conference table",
+    caption: "Leadership training grounded in firsthand executive experience",
   },
   {
     kind: "photo",
     src: polytechnicPhoto,
     description:
       "Jeannette behind the sign for Baltimore Polytechnic Institute",
-    caption: "At Baltimore Polytechnic Institute",
+    caption: "At her alma mater, Baltimore Polytechnic Institute",
   },
   {
     kind: "photo",
@@ -41,11 +43,13 @@ const galleryItems: GalleryItem[] = [
     kind: "photo",
     src: gardenPhoto,
     description: "Jeannette sitting among flowers in a garden",
+    caption: "Author of the memoir Tomme’s Girl",
   },
   {
     kind: "photo",
     src: executivePortrait,
     description: "Jeannette smiling in glasses and a white shirt",
+    caption: "Creator of the LEAD BOLDLY™ Leadership Workbook",
   },
 ];
 
