@@ -1374,6 +1374,122 @@ footer {
   margin-bottom: 30px;
 }
 
+.work-gallery h2 {
+  font-size: clamp(2.5rem, 4.2vw, 5rem);
+  margin: 0 0 36px;
+}
+
+.work-gallery .eyebrow {
+  color: #526660;
+  margin-bottom: 16px;
+}
+
+.work-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 36px) clamp(12px, 1.8vw, 26px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-gallery figure {
+  margin: 0;
+}
+
+.work-gallery figcaption {
+  margin-top: 10px;
+  color: #526660;
+  font-size: 0.85rem;
+}
+
+.work-gallery-tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 0;
+  background: var(--sage);
+  cursor: pointer;
+}
+
+.work-gallery-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.work-gallery-icon,
+.work-gallery-close {
+  display: grid;
+  place-items: center;
+  background: var(--pine);
+  color: var(--cream);
+}
+
+.work-gallery-icon {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  width: 34px;
+  height: 34px;
+}
+
+.work-gallery-tile:hover .work-gallery-icon,
+.work-gallery-close:hover {
+  background: var(--ochre);
+  color: var(--ink);
+}
+
+.work-gallery-tile:focus-visible,
+.work-gallery-close:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 3px;
+}
+
+html:has(.work-gallery-dialog[open]) {
+  overflow: hidden;
+}
+
+.work-gallery-dialog {
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.work-gallery-dialog::backdrop {
+  background: rgb(22 45 42 / 85%);
+}
+
+.work-gallery-preview {
+  padding: 12px;
+}
+
+.work-gallery-close {
+  width: 44px;
+  height: 44px;
+  margin: 0 0 12px auto;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+}
+
+.work-gallery-preview img,
+.work-gallery-preview video {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100dvh - 150px);
+  object-fit: contain;
+}
+
 .book-page-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1893,6 +2009,10 @@ footer {
   .work-cta {
     padding-left: 6vw;
     padding-right: 6vw;
+  }
+
+  .work-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .book-page-grid {

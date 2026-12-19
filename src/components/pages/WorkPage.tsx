@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import gardenPortrait from "@/assets/jeannette-garden-2.jpg";
 import { ContentPageLayout, PageIntro } from "@/components/ContentPageLayout";
+import WorkGallery from "./WorkGallery";
 
 export default function WorkPage() {
   return (
@@ -73,6 +74,7 @@ export default function WorkPage() {
           Start the conversation <ArrowRight size={18} />
         </Link>
       </section>
+      <WorkGallery />
     </ContentPageLayout>
   );
 }
